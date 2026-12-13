@@ -1,0 +1,31 @@
+Mounika Menon
+Email: mounika.c033@example.com | Phone: +91 9700147975 | Hyderabad
+
+SUMMARY
+Data analyst who turns messy business data into decisions.
+
+SKILLS
+Excel, MS-Excel, Python, Pandas, DAX, Power BI, SQL, PostgreSQL, Hypothesis testing, A/B testing, Tableau
+
+EXPERIENCE
+Data Analyst, Saffron Insurance (2020 - 2021)
+- Used pandas and matplotlib for exploratory analysis of 2M customer transactions
+- Designed Power BI dashboards with DAX measures (YoY, rolling 12M) used by 30 category managers
+- Created Tableau dashboards for regional operations
+- Automated a 15-sheet MIS workbook in Excel, saving 6 hours a week
+Data Analyst, Bluepeak Analytics (2021 - 2024)
+- Built a star-schema data model in PowerBI and published reports to the Power BI Service
+- Optimised slow MySQL reports with indexes, cutting run time from 12 min to 40 s
+- Created Tableau dashboards for regional operations
+- Applied hypothesis testing and regression to explain drivers of store-level sales
+Data Analyst, Saffron Insurance (2024 - Present)
+- Optimised slow MySQL reports with indexes, cutting run time from 12 min to 40 s
+- Applied hypothesis testing and regression to explain drivers of store-level sales
+- Built Excel models with XLOOKUP, pivot tables and Power Query for monthly budget variance
+- Designed Power BI dashboards with DAX measures (YoY, rolling 12M) used by 30 category managers
+
+PROJECTS
+- Project: wrote SQL queries with window functions and CTEs on a 40M-row sales table to build weekly KPIs
+
+EDUCATION
+MBA (Business Analytics), Osmania University, 2019

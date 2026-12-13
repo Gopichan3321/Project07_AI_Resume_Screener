@@ -1,0 +1,36 @@
+Rahul Joshi
+Email: rahul.c012@example.com | Phone: +91 9250085754 | Visakhapatnam
+
+SUMMARY
+Machine learning practitioner focused on models that ship.
+
+SKILLS
+AWS, FastAPI, PyTorch, TensorFlow, LightGBM, scikit-learn, NumPy, Python, MySQL, SQL, Statistics, Hypothesis testing
+
+EXPERIENCE
+ML Engineer, Indus EdTech (2019 - 2020)
+- Deployed models as FastAPI services in Docker on AWS ECS with MLflow model registry
+- Trained gradient-boosting (XGBoost, LightGBM) credit-default models; improved AUC from 0.71 to 0.79
+- Wrote SQL queries with window functions and CTEs on a 40M-row sales table to build weekly KPIs
+- Ran A/B tests on checkout changes (t-tests, confidence intervals) and presented the uplift to leadership
+Data Scientist, Zentrix Solutions (2020 - 2022)
+- Deployed models as FastAPI services in Docker on AWS ECS with MLflow model registry
+- Cleaned and merged 12 CSV sources with Python pandas; automated the pipeline with scheduled scripts
+- Built an LSTM demand-forecasting model in PyTorch
+- Applied hypothesis testing and regression to explain drivers of store-level sales
+Data Scientist, Bluepeak Analytics (2022 - 2023)
+- Trained gradient-boosting (XGBoost, LightGBM) credit-default models; improved AUC from 0.71 to 0.79
+- Built an LSTM demand-forecasting model in PyTorch
+- Optimised slow MySQL reports with indexes, cutting run time from 12 min to 40 s
+- Set up batch scoring jobs and drift monitoring for 3 production models
+Data Scientist, Bluepeak Analytics (2023 - Present)
+- Optimised slow MySQL reports with indexes, cutting run time from 12 min to 40 s
+- Deployed models as FastAPI services in Docker on AWS ECS with MLflow model registry
+- Used pandas and matplotlib for exploratory analysis of 2M customer transactions
+- Ran A/B tests on checkout changes (t-tests, confidence intervals) and presented the uplift to leadership
+
+PROJECTS
+- Project: built a churn classifier with scikit-learn pipelines, cross-validation and SHAP explanations
+
+EDUCATION
+M.Tech Data Science, Osmania University, 2018

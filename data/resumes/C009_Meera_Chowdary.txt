@@ -1,0 +1,33 @@
+Meera Chowdary
+Email: meera.c009@example.com | Phone: +91 9986030010 | Vijayawada
+
+SUMMARY
+Data analyst who turns messy business data into decisions.
+
+SKILLS
+MS-Excel, Excel, NumPy, Python, DAX, Power BI, PostgreSQL, SQL, A/B testing, Statistics
+
+EXPERIENCE
+Data Analyst, Vayu Logistics (2020 - 2021)
+- Cleaned and merged 12 CSV sources with Python pandas; automated the pipeline with scheduled scripts
+- Ran A/B tests on checkout changes (t-tests, confidence intervals) and presented the uplift to leadership
+- Built Excel models with XLOOKUP, pivot tables and Power Query for monthly budget variance
+- Designed Power BI dashboards with DAX measures (YoY, rolling 12M) used by 30 category managers
+Data Analyst, Saffron Insurance (2021 - 2023)
+- Built a star-schema data model in PowerBI and published reports to the Power BI Service
+- Used pandas and matplotlib for exploratory analysis of 2M customer transactions
+- Wrote SQL queries with window functions and CTEs on a 40M-row sales table to build weekly KPIs
+- Built Excel models with XLOOKUP, pivot tables and Power Query for monthly budget variance
+Data Analyst, Zentrix Solutions (2023 - 2024)
+- Designed Power BI dashboards with DAX measures (YoY, rolling 12M) used by 30 category managers
+- Built Excel models with XLOOKUP, pivot tables and Power Query for monthly budget variance
+- Used pandas and matplotlib for exploratory analysis of 2M customer transactions
+- Optimised slow MySQL reports with indexes, cutting run time from 12 min to 40 s
+Data Analyst, Bluepeak Analytics (2024 - Present)
+- Optimised slow MySQL reports with indexes, cutting run time from 12 min to 40 s
+- Built a star-schema data model in PowerBI and published reports to the Power BI Service
+- Automated a 15-sheet MIS workbook in Excel, saving 6 hours a week
+- Ran A/B tests on checkout changes (t-tests, confidence intervals) and presented the uplift to leadership
+
+EDUCATION
+B.Sc Statistics, Amity University, 2020

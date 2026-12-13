@@ -1,0 +1,21 @@
+Job Title: Generative AI Engineer
+Company: Kaveri AI Labs (fictional)
+Location: Pune / remote
+Experience: 1-4 years
+
+About the role:
+Build retrieval-augmented assistants and agentic workflows on top of LLM APIs, with strong evaluation and guardrails.
+
+Must-have skills:
+- Python
+- LLM APIs
+- Prompt engineering
+- RAG
+- Vector databases
+
+Nice-to-have:
+- LangChain/LlamaIndex
+- Agents
+- FastAPI
+- Evaluation of LLM outputs
+- Fine-tuning

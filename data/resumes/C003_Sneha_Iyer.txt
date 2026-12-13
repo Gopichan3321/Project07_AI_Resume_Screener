@@ -1,0 +1,20 @@
+Sneha Iyer
+Email: sneha.c003@example.com | Phone: +91 9376169907 | Chennai
+
+SUMMARY
+Machine learning practitioner focused on models that ship.
+
+SKILLS
+XGBoost, scikit-learn, NumPy, Pandas, MySQL, PostgreSQL
+
+EXPERIENCE
+ML Engineer, Bluepeak Analytics (2024 - Present)
+- Trained gradient-boosting (XGBoost, LightGBM) credit-default models; improved AUC from 0.71 to 0.79
+
+PROJECTS
+- Project: used pandas and matplotlib for exploratory analysis of 2M customer transactions
+- Project: wrote SQL queries with window functions and CTEs on a 40M-row sales table to build weekly KPIs
+- Project: built a churn classifier with scikit-learn pipelines, cross-validation and SHAP explanations
+
+EDUCATION
+B.Tech Computer Science, NIT Warangal, 2022

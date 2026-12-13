@@ -1,0 +1,28 @@
+Fatima Varma
+Email: fatima.c039@example.com | Phone: +91 9581475930 | Visakhapatnam
+
+SUMMARY
+Builder of LLM-powered applications.
+
+SKILLS
+LangChain, Agents, AWS, FastAPI, OpenAI API, Claude API, NumPy, Pandas, Pinecone, Embeddings
+
+EXPERIENCE
+AI Engineer, Zentrix Solutions (2020 - 2023)
+- Implemented semantic search with sentence embeddings in FAISS and Pinecone, hybrid with BM25
+- Built an evaluation harness for LLM answers (faithfulness, relevance) with 200 golden questions
+- Designed prompts with few-shot examples and JSON output schemas; reduced hallucinations with citation checks
+- Cleaned and merged 12 CSV sources with Python pandas; automated the pipeline with scheduled scripts
+AI Engineer, Vayu Logistics (2023 - 2024)
+- Cleaned and merged 12 CSV sources with Python pandas; automated the pipeline with scheduled scripts
+- Set up batch scoring jobs and drift monitoring for 3 production models
+- Implemented semantic search with sentence embeddings in FAISS and Pinecone, hybrid with BM25
+- Created a LangChain agent with tool calling (SQL + web search) for analyst self-service
+AI Engineer, Coral Commerce (2024 - Present)
+- Designed prompts with few-shot examples and JSON output schemas; reduced hallucinations with citation checks
+- Cleaned and merged 12 CSV sources with Python pandas; automated the pipeline with scheduled scripts
+- Implemented semantic search with sentence embeddings in FAISS and Pinecone, hybrid with BM25
+- Deployed models as FastAPI services in Docker on AWS ECS with MLflow model registry
+
+EDUCATION
+MBA (Business Analytics), VIT Vellore, 2019

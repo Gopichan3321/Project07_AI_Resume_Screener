@@ -1,0 +1,23 @@
+Pranav Das
+Email: pranav.c030@example.com | Phone: +91 9607924271 | Hyderabad
+
+SUMMARY
+Front-end developer passionate about fast, accessible UIs.
+
+SKILLS
+React, CSS
+
+EXPERIENCE
+Front-end Developer, Kestrel Fintech (2019 - 2021)
+- Built React and TypeScript front-ends for an e-commerce site
+Front-end Developer, Indus EdTech (2021 - 2022)
+- Improved Lighthouse performance score from 62 to 91
+Front-end Developer, Kestrel Fintech (2022 - 2023)
+- Built React and TypeScript front-ends for an e-commerce site
+Front-end Developer, Indus EdTech (2023 - Present)
+- Improved Lighthouse performance score from 62 to 91
+
+PROJECTS
+
+EDUCATION
+B.Tech Computer Science, JNTU Hyderabad, 2018

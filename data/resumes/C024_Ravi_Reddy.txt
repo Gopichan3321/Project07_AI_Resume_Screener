@@ -1,0 +1,23 @@
+Ravi Reddy
+Email: ravi.c024@example.com | Phone: +91 9743922620 | Vijayawada
+
+SUMMARY
+Front-end developer passionate about fast, accessible UIs.
+
+SKILLS
+TypeScript, CSS
+
+EXPERIENCE
+Front-end Developer, Coral Commerce (2019 - 2021)
+- Improved Lighthouse performance score from 62 to 91
+Front-end Developer, Kestrel Fintech (2021 - 2022)
+- Built React and TypeScript front-ends for an e-commerce site
+Front-end Developer, Orbit Retail (2022 - 2023)
+- Built React and TypeScript front-ends for an e-commerce site
+Front-end Developer, Tarang Telecom (2023 - Present)
+- Improved Lighthouse performance score from 62 to 91
+
+PROJECTS
+
+EDUCATION
+B.Tech Computer Science, JNTU Hyderabad, 2019

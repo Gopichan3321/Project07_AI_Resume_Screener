@@ -1,0 +1,14 @@
+anthropic>=0.40
+pypdf
+python-docx
+openpyxl
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+seaborn
+jupyter
+streamlit
+# only to regenerate the sample data:
+reportlab

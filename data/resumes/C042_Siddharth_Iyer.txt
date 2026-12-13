@@ -1,0 +1,19 @@
+Siddharth Iyer
+Email: siddharth.c042@example.com | Phone: +91 9865705927 | Pune
+
+SUMMARY
+Data analyst who turns messy business data into decisions.
+
+SKILLS
+Excel, Advanced Excel, PowerBI, DAX, SQL, MySQL, Tableau
+
+EXPERIENCE
+Fresher. No full-time experience.
+
+PROJECTS
+- Project: optimised slow MySQL reports with indexes, cutting run time from 12 min to 40 s
+- Project: automated a 15-sheet MIS workbook in Excel, saving 6 hours a week
+- Project: designed Power BI dashboards with DAX measures (YoY, rolling 12M) used by 30 category managers
+
+EDUCATION
+B.Tech Computer Science, Amity University, 2024

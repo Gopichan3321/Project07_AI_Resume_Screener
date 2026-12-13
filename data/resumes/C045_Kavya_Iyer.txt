@@ -1,0 +1,19 @@
+Kavya Iyer
+Email: kavya.c045@example.com | Phone: +91 9690066460 | Visakhapatnam
+
+SUMMARY
+HR professional with recruitment expertise.
+
+SKILLS
+Excel, Advanced Excel, Recruitment, Payroll
+
+EXPERIENCE
+HR Executive, Orbit Retail (2020 - 2022)
+- Ran employee engagement surveys and onboarding programmes
+- Automated a 15-sheet MIS workbook in Excel, saving 6 hours a week
+HR Executive, Coral Commerce (2022 - Present)
+- Ran employee engagement surveys and onboarding programmes
+- Built Excel models with XLOOKUP, pivot tables and Power Query for monthly budget variance
+
+EDUCATION
+MBA (HR), Pune University, 2020

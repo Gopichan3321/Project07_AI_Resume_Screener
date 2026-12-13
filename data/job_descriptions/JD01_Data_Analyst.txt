@@ -1,0 +1,21 @@
+Job Title: Data Analyst
+Company: Nimbus Retail Pvt Ltd (fictional)
+Location: Hyderabad (hybrid)
+Experience: 1-4 years
+
+About the role:
+Own weekly sales and customer dashboards, answer ad-hoc business questions with SQL, and present insights to category managers.
+
+Must-have skills:
+- SQL
+- Excel
+- Power BI
+- Python (pandas)
+- Statistics
+
+Nice-to-have:
+- DAX
+- Tableau
+- A/B testing
+- Stakeholder communication
+- ETL

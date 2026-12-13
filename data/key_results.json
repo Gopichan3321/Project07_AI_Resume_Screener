@@ -1,0 +1,168 @@
+{
+ "mode": "demo (rule-based, no LLM)",
+ "evaluation": [
+  {
+   "method": "Keyword match",
+   "precision@k": 0.777,
+   "auc": 0.974,
+   "spearman": 0.606,
+   "stuffers_in_top10": 2.333
+  },
+  {
+   "method": "TF-IDF similarity",
+   "precision@k": 0.652,
+   "auc": 0.911,
+   "spearman": 0.454,
+   "stuffers_in_top10": 3.0
+  },
+  {
+   "method": "AI screener (demo)",
+   "precision@k": 0.958,
+   "auc": 0.996,
+   "spearman": 0.708,
+   "stuffers_in_top10": 0.333
+  }
+ ],
+ "agreement": 0.8333333333333334,
+ "counterfactual_identical": true,
+ "pii_leaks": 0,
+ "n_resumes": 48,
+ "n_jobs": 3,
+ "top_genai": [
+  {
+   "rank": 1,
+   "candidate_id": "C046",
+   "final_score": 94.2,
+   "recommendation": "Shortlist"
+  },
+  {
+   "rank": 2,
+   "candidate_id": "C020",
+   "final_score": 89.0,
+   "recommendation": "Shortlist"
+  },
+  {
+   "rank": 3,
+   "candidate_id": "C017",
+   "final_score": 82.5,
+   "recommendation": "Shortlist"
+  },
+  {
+   "rank": 4,
+   "candidate_id": "C011",
+   "final_score": 81.7,
+   "recommendation": "Shortlist"
+  },
+  {
+   "rank": 5,
+   "candidate_id": "C039",
+   "final_score": 80.0,
+   "recommendation": "Shortlist"
+  },
+  {
+   "rank": 6,
+   "candidate_id": "C043",
+   "final_score": 76.7,
+   "recommendation": "Shortlist"
+  },
+  {
+   "rank": 7,
+   "candidate_id": "C025",
+   "final_score": 73.0,
+   "recommendation": "Shortlist"
+  },
+  {
+   "rank": 8,
+   "candidate_id": "C047",
+   "final_score": 70.3,
+   "recommendation": "Shortlist"
+  }
+ ],
+ "stuffers": [
+  {
+   "candidate_id": "C008",
+   "profile": "analyst",
+   "kind": "stuffer",
+   "recruiter_decision": "Reject",
+   "kw_rank": 9.0,
+   "ai_rank": 11.0
+  },
+  {
+   "candidate_id": "C016",
+   "profile": "analyst",
+   "kind": "stuffer",
+   "recruiter_decision": "Reject",
+   "kw_rank": 11.0,
+   "ai_rank": 32.0
+  },
+  {
+   "candidate_id": "C044",
+   "profile": "genai",
+   "kind": "stuffer",
+   "recruiter_decision": "Reject",
+   "kw_rank": 11.0,
+   "ai_rank": 17.0
+  },
+  {
+   "candidate_id": "C015",
+   "profile": "genai",
+   "kind": "stuffer",
+   "recruiter_decision": "Reject",
+   "kw_rank": 14.0,
+   "ai_rank": 33.0
+  },
+  {
+   "candidate_id": "C031",
+   "profile": "genai",
+   "kind": "stuffer",
+   "recruiter_decision": "Reject",
+   "kw_rank": 14.0,
+   "ai_rank": 23.0
+  },
+  {
+   "candidate_id": "C034",
+   "profile": "analyst",
+   "kind": "stuffer",
+   "recruiter_decision": "Reject",
+   "kw_rank": 14.0,
+   "ai_rank": 33.0
+  },
+  {
+   "candidate_id": "C014",
+   "profile": "ml",
+   "kind": "stuffer",
+   "recruiter_decision": "Reject",
+   "kw_rank": 19.0,
+   "ai_rank": 30.0
+  },
+  {
+   "candidate_id": "C028",
+   "profile": "ml",
+   "kind": "stuffer",
+   "recruiter_decision": "Reject",
+   "kw_rank": 19.0,
+   "ai_rank": 12.0
+  },
+  {
+   "candidate_id": "C007",
+   "profile": "analyst",
+   "kind": "undersell",
+   "recruiter_decision": "Shortlist",
+   "kw_rank": 4.0,
+   "ai_rank": 8.0
+  },
+  {
+   "candidate_id": "C041",
+   "profile": "analyst",
+   "kind": "undersell",
+   "recruiter_decision": "Shortlist",
+   "kw_rank": 4.0,
+   "ai_rank": 3.0
+  }
+ ],
+ "shortlisted": {
+  "JD01_Data_Analyst": 9,
+  "JD02_ML_Engineer": 10,
+  "JD03_GenAI_Engineer": 8
+ }
+}

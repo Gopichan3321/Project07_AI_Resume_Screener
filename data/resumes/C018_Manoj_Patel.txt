@@ -1,0 +1,23 @@
+Manoj Patel
+Email: manoj.c018@example.com | Phone: +91 9601680437 | Visakhapatnam
+
+SUMMARY
+Machine learning practitioner focused on models that ship.
+
+SKILLS
+Docker, FastAPI, Machine Learning, XGBoost, Python, NumPy, PostgreSQL, MySQL, A/B testing, Hypothesis testing
+
+EXPERIENCE
+ML Engineer, Bluepeak Analytics (2021 - 2024)
+- Cleaned and merged 12 CSV sources with Python pandas; automated the pipeline with scheduled scripts
+- Trained gradient-boosting (XGBoost, LightGBM) credit-default models; improved AUC from 0.71 to 0.79
+- Deployed models as FastAPI services in Docker on AWS ECS with MLflow model registry
+- Optimised slow MySQL reports with indexes, cutting run time from 12 min to 40 s
+Data Scientist, Lumen Health Tech (2024 - Present)
+- Used pandas and matplotlib for exploratory analysis of 2M customer transactions
+- Wrote SQL queries with window functions and CTEs on a 40M-row sales table to build weekly KPIs
+- Trained gradient-boosting (XGBoost, LightGBM) credit-default models; improved AUC from 0.71 to 0.79
+- Deployed models as FastAPI services in Docker on AWS ECS with MLflow model registry
+
+EDUCATION
+B.Tech ECE, Osmania University, 2021

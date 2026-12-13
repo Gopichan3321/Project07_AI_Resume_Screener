@@ -1,0 +1,17 @@
+Harika Iyer
+Email: harika.c015@example.com | Phone: +91 9552701277 | Chennai
+
+SUMMARY
+Highly motivated professional skilled in Data Analytics, Machine Learning, Deep Learning, Generative AI, LLMs and Cloud.
+
+SKILLS
+LangChain, LLM evaluation, FastAPI, MLflow, Advanced Excel, Excel, Fine-tuning, LoRA, Claude API, RAG, XGBoost, scikit-learn, Python, Pandas, PowerBI, Power BI, MySQL, SQL, Statistics, A/B testing, Embeddings, Vector DB
+
+EXPERIENCE
+Fresher. No full-time experience.
+
+EDUCATION
+B.Tech Computer Science, Pune University, 2025
+
+CERTIFICATIONS
+Online certificate in Data Science, AI and Machine Learning (6 weeks)

@@ -1,0 +1,30 @@
+Aarav Menon
+Email: aarav.c048@example.com | Phone: +91 9460379708 | Bengaluru
+
+SUMMARY
+Builder of LLM-powered applications.
+
+SKILLS
+LLM evaluation, Agents, LoRA, Fine-tuning, Claude API, LLM, LightGBM, XGBoost, NumPy, Pandas, FAISS, Vector DB
+
+EXPERIENCE
+AI Engineer, Orbit Retail (2019 - 2022)
+- Cleaned and merged 12 CSV sources with Python pandas; automated the pipeline with scheduled scripts
+- Implemented semantic search with sentence embeddings in FAISS and Pinecone, hybrid with BM25
+- Fine-tuned a small open-source LLM with LoRA for support-ticket classification
+- Trained gradient-boosting (XGBoost, LightGBM) credit-default models; improved AUC from 0.71 to 0.79
+AI Engineer, Kestrel Fintech (2022 - 2024)
+- Trained gradient-boosting (XGBoost, LightGBM) credit-default models; improved AUC from 0.71 to 0.79
+- Implemented semantic search with sentence embeddings in FAISS and Pinecone, hybrid with BM25
+- Cleaned and merged 12 CSV sources with Python pandas; automated the pipeline with scheduled scripts
+- Fine-tuned a small open-source LLM with LoRA for support-ticket classification
+AI Engineer, Tarang Telecom (2024 - Present)
+- Fine-tuned a small open-source LLM with LoRA for support-ticket classification
+- Implemented semantic search with sentence embeddings in FAISS and Pinecone, hybrid with BM25
+- Created a LangChain agent with tool calling (SQL + web search) for analyst self-service
+- Used pandas and matplotlib for exploratory analysis of 2M customer transactions
+
+PROJECTS
+
+EDUCATION
+MBA (Business Analytics), VIT Vellore, 2018

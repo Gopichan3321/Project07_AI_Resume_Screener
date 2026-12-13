@@ -1,0 +1,22 @@
+Job Title: Machine Learning Engineer
+Company: FinEdge Analytics (fictional)
+Location: Bengaluru
+Experience: 2-5 years
+
+About the role:
+Build and deploy credit-risk and fraud models, own the feature pipeline, and monitor models in production.
+
+Must-have skills:
+- Python
+- scikit-learn
+- Machine Learning
+- SQL
+- Model deployment
+
+Nice-to-have:
+- XGBoost/LightGBM
+- Docker
+- MLflow
+- AWS
+- Feature engineering
+- Deep Learning

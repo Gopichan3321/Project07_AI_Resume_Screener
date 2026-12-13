@@ -1,0 +1,26 @@
+Shruti Joshi
+Email: shruti.c027@example.com | Phone: +91 9626364651 | Visakhapatnam
+
+SUMMARY
+Machine learning practitioner focused on models that ship.
+
+SKILLS
+NumPy, SQL
+
+EXPERIENCE
+ML Engineer, Kestrel Fintech (2020 - 2022)
+- Optimised slow MySQL reports with indexes, cutting run time from 12 min to 40 s
+- Deployed models as FastAPI services in Docker on AWS ECS with MLflow model registry
+- Applied hypothesis testing and regression to explain drivers of store-level sales
+- Fine-tuned a CNN in TensorFlow for document classification (94% accuracy)
+Data Scientist, Vayu Logistics (2022 - Present)
+- Fine-tuned a CNN in TensorFlow for document classification (94% accuracy)
+- Cleaned and merged 12 CSV sources with Python pandas; automated the pipeline with scheduled scripts
+- Applied hypothesis testing and regression to explain drivers of store-level sales
+- Wrote SQL queries with window functions and CTEs on a 40M-row sales table to build weekly KPIs
+
+PROJECTS
+- Project: trained gradient-boosting (XGBoost, LightGBM) credit-default models; improved AUC from 0.71 to 0.79
+
+EDUCATION
+B.Sc Statistics, Christ University, 2018

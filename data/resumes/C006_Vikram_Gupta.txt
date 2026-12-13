@@ -1,0 +1,26 @@
+Vikram Gupta
+Email: vikram.c006@example.com | Phone: +91 9314041223 | Chennai
+
+SUMMARY
+Machine learning practitioner focused on models that ship.
+
+SKILLS
+Pandas, SQL
+
+EXPERIENCE
+ML Engineer, Zentrix Solutions (2021 - 2024)
+- Applied hypothesis testing and regression to explain drivers of store-level sales
+- Built an LSTM demand-forecasting model in PyTorch
+- Trained gradient-boosting (XGBoost, LightGBM) credit-default models; improved AUC from 0.71 to 0.79
+- Deployed models as FastAPI services in Docker on AWS ECS with MLflow model registry
+Data Scientist, Vayu Logistics (2024 - Present)
+- Fine-tuned a CNN in TensorFlow for document classification (94% accuracy)
+- Wrote SQL queries with window functions and CTEs on a 40M-row sales table to build weekly KPIs
+- Set up batch scoring jobs and drift monitoring for 3 production models
+- Cleaned and merged 12 CSV sources with Python pandas; automated the pipeline with scheduled scripts
+
+PROJECTS
+- Project: used pandas and matplotlib for exploratory analysis of 2M customer transactions
+
+EDUCATION
+MBA (Business Analytics), IIIT Hyderabad, 2020

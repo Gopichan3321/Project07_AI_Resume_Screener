@@ -1,0 +1,338 @@
+[
+ {
+  "id": "C001",
+  "file": "C001_Ananya_Menon.pdf",
+  "profile": "ml",
+  "kind": "genuine",
+  "years": 4
+ },
+ {
+  "id": "C002",
+  "file": "C002_Rohit_Singh.docx",
+  "profile": "analyst",
+  "kind": "genuine",
+  "years": 5
+ },
+ {
+  "id": "C003",
+  "file": "C003_Sneha_Iyer.txt",
+  "profile": "ml",
+  "kind": "partial",
+  "years": 1
+ },
+ {
+  "id": "C004",
+  "file": "C004_Karthik_Khan.pdf",
+  "profile": "analyst",
+  "kind": "junior",
+  "years": 0
+ },
+ {
+  "id": "C005",
+  "file": "C005_Divya_Menon.docx",
+  "profile": "hr",
+  "kind": "genuine",
+  "years": 4
+ },
+ {
+  "id": "C006",
+  "file": "C006_Vikram_Gupta.txt",
+  "profile": "ml",
+  "kind": "undersell",
+  "years": 4
+ },
+ {
+  "id": "C007",
+  "file": "C007_Pooja_Naidu.pdf",
+  "profile": "analyst",
+  "kind": "undersell",
+  "years": 3
+ },
+ {
+  "id": "C008",
+  "file": "C008_Arjun_Iyer.docx",
+  "profile": "analyst",
+  "kind": "stuffer",
+  "years": 2
+ },
+ {
+  "id": "C009",
+  "file": "C009_Meera_Chowdary.txt",
+  "profile": "analyst",
+  "kind": "genuine",
+  "years": 5
+ },
+ {
+  "id": "C010",
+  "file": "C010_Sai_Gupta.pdf",
+  "profile": "mech",
+  "kind": "genuine",
+  "years": 2
+ },
+ {
+  "id": "C011",
+  "file": "C011_Lakshmi_Patel.docx",
+  "profile": "genai",
+  "kind": "genuine",
+  "years": 6
+ },
+ {
+  "id": "C012",
+  "file": "C012_Rahul_Joshi.txt",
+  "profile": "ml",
+  "kind": "genuine",
+  "years": 6
+ },
+ {
+  "id": "C013",
+  "file": "C013_Keerthi_Joshi.pdf",
+  "profile": "hr",
+  "kind": "genuine",
+  "years": 4
+ },
+ {
+  "id": "C014",
+  "file": "C014_Naveen_Patel.docx",
+  "profile": "ml",
+  "kind": "stuffer",
+  "years": 2
+ },
+ {
+  "id": "C015",
+  "file": "C015_Harika_Iyer.txt",
+  "profile": "genai",
+  "kind": "stuffer",
+  "years": 0
+ },
+ {
+  "id": "C016",
+  "file": "C016_Aditya_Menon.pdf",
+  "profile": "analyst",
+  "kind": "stuffer",
+  "years": 0
+ },
+ {
+  "id": "C017",
+  "file": "C017_Priya_Menon.docx",
+  "profile": "genai",
+  "kind": "undersell",
+  "years": 3
+ },
+ {
+  "id": "C018",
+  "file": "C018_Manoj_Patel.txt",
+  "profile": "ml",
+  "kind": "genuine",
+  "years": 4
+ },
+ {
+  "id": "C019",
+  "file": "C019_Swathi_Joshi.pdf",
+  "profile": "analyst",
+  "kind": "genuine",
+  "years": 3
+ },
+ {
+  "id": "C020",
+  "file": "C020_Kiran_Menon.docx",
+  "profile": "genai",
+  "kind": "genuine",
+  "years": 4
+ },
+ {
+  "id": "C021",
+  "file": "C021_Bhavana_Iyer.txt",
+  "profile": "ml",
+  "kind": "genuine",
+  "years": 5
+ },
+ {
+  "id": "C022",
+  "file": "C022_Suresh_Joshi.pdf",
+  "profile": "analyst",
+  "kind": "genuine",
+  "years": 2
+ },
+ {
+  "id": "C023",
+  "file": "C023_Nikhila_Varma.docx",
+  "profile": "ml",
+  "kind": "partial",
+  "years": 1
+ },
+ {
+  "id": "C024",
+  "file": "C024_Ravi_Reddy.txt",
+  "profile": "frontend",
+  "kind": "genuine",
+  "years": 6
+ },
+ {
+  "id": "C025",
+  "file": "C025_Tejaswini_Iyer.pdf",
+  "profile": "genai",
+  "kind": "genuine",
+  "years": 4
+ },
+ {
+  "id": "C026",
+  "file": "C026_Varun_Iyer.docx",
+  "profile": "genai",
+  "kind": "partial",
+  "years": 2
+ },
+ {
+  "id": "C027",
+  "file": "C027_Shruti_Joshi.txt",
+  "profile": "ml",
+  "kind": "undersell",
+  "years": 5
+ },
+ {
+  "id": "C028",
+  "file": "C028_Abhishek_Joshi.pdf",
+  "profile": "ml",
+  "kind": "stuffer",
+  "years": 2
+ },
+ {
+  "id": "C029",
+  "file": "C029_Deepika_Gupta.docx",
+  "profile": "ml",
+  "kind": "genuine",
+  "years": 4
+ },
+ {
+  "id": "C030",
+  "file": "C030_Pranav_Das.txt",
+  "profile": "frontend",
+  "kind": "genuine",
+  "years": 6
+ },
+ {
+  "id": "C031",
+  "file": "C031_Sravani_Das.pdf",
+  "profile": "genai",
+  "kind": "stuffer",
+  "years": 1
+ },
+ {
+  "id": "C032",
+  "file": "C032_Ajay_Menon.docx",
+  "profile": "analyst",
+  "kind": "genuine",
+  "years": 5
+ },
+ {
+  "id": "C033",
+  "file": "C033_Mounika_Menon.txt",
+  "profile": "analyst",
+  "kind": "genuine",
+  "years": 5
+ },
+ {
+  "id": "C034",
+  "file": "C034_Gopal_Kulkarni.pdf",
+  "profile": "analyst",
+  "kind": "stuffer",
+  "years": 0
+ },
+ {
+  "id": "C035",
+  "file": "C035_Ishita_Pillai.docx",
+  "profile": "ml",
+  "kind": "genuine",
+  "years": 3
+ },
+ {
+  "id": "C036",
+  "file": "C036_Yash_Singh.txt",
+  "profile": "mech",
+  "kind": "genuine",
+  "years": 6
+ },
+ {
+  "id": "C037",
+  "file": "C037_Revathi_Kulkarni.pdf",
+  "profile": "analyst",
+  "kind": "genuine",
+  "years": 3
+ },
+ {
+  "id": "C038",
+  "file": "C038_Imran_Naidu.docx",
+  "profile": "frontend",
+  "kind": "genuine",
+  "years": 4
+ },
+ {
+  "id": "C039",
+  "file": "C039_Fatima_Varma.txt",
+  "profile": "genai",
+  "kind": "genuine",
+  "years": 5
+ },
+ {
+  "id": "C040",
+  "file": "C040_Joseph_Menon.pdf",
+  "profile": "mech",
+  "kind": "genuine",
+  "years": 2
+ },
+ {
+  "id": "C041",
+  "file": "C041_Ayesha_Chowdary.docx",
+  "profile": "analyst",
+  "kind": "undersell",
+  "years": 4
+ },
+ {
+  "id": "C042",
+  "file": "C042_Siddharth_Iyer.txt",
+  "profile": "analyst",
+  "kind": "junior",
+  "years": 0
+ },
+ {
+  "id": "C043",
+  "file": "C043_Hema_Singh.pdf",
+  "profile": "genai",
+  "kind": "partial",
+  "years": 2
+ },
+ {
+  "id": "C044",
+  "file": "C044_Nitin_Chowdary.docx",
+  "profile": "genai",
+  "kind": "stuffer",
+  "years": 1
+ },
+ {
+  "id": "C045",
+  "file": "C045_Kavya_Iyer.txt",
+  "profile": "hr",
+  "kind": "genuine",
+  "years": 5
+ },
+ {
+  "id": "C046",
+  "file": "C046_Ramesh_Gupta.pdf",
+  "profile": "genai",
+  "kind": "genuine",
+  "years": 2
+ },
+ {
+  "id": "C047",
+  "file": "C047_Anjali_Naidu.docx",
+  "profile": "genai",
+  "kind": "undersell",
+  "years": 3
+ },
+ {
+  "id": "C048",
+  "file": "C048_Aarav_Menon.txt",
+  "profile": "genai",
+  "kind": "genuine",
+  "years": 6
+ }
+]

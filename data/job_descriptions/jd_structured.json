@@ -1,0 +1,66 @@
+{
+ "JD01_Data_Analyst": {
+  "title": "Data Analyst",
+  "company": "Nimbus Retail Pvt Ltd (fictional)",
+  "location": "Hyderabad (hybrid)",
+  "experience": "1-4 years",
+  "must": [
+   "SQL",
+   "Excel",
+   "Power BI",
+   "Python (pandas)",
+   "Statistics"
+  ],
+  "nice": [
+   "DAX",
+   "Tableau",
+   "A/B testing",
+   "Stakeholder communication",
+   "ETL"
+  ],
+  "about": "Own weekly sales and customer dashboards, answer ad-hoc business questions with SQL, and present insights to category managers."
+ },
+ "JD02_ML_Engineer": {
+  "title": "Machine Learning Engineer",
+  "company": "FinEdge Analytics (fictional)",
+  "location": "Bengaluru",
+  "experience": "2-5 years",
+  "must": [
+   "Python",
+   "scikit-learn",
+   "Machine Learning",
+   "SQL",
+   "Model deployment"
+  ],
+  "nice": [
+   "XGBoost/LightGBM",
+   "Docker",
+   "MLflow",
+   "AWS",
+   "Feature engineering",
+   "Deep Learning"
+  ],
+  "about": "Build and deploy credit-risk and fraud models, own the feature pipeline, and monitor models in production."
+ },
+ "JD03_GenAI_Engineer": {
+  "title": "Generative AI Engineer",
+  "company": "Kaveri AI Labs (fictional)",
+  "location": "Pune / remote",
+  "experience": "1-4 years",
+  "must": [
+   "Python",
+   "LLM APIs",
+   "Prompt engineering",
+   "RAG",
+   "Vector databases"
+  ],
+  "nice": [
+   "LangChain/LlamaIndex",
+   "Agents",
+   "FastAPI",
+   "Evaluation of LLM outputs",
+   "Fine-tuning"
+  ],
+  "about": "Build retrieval-augmented assistants and agentic workflows on top of LLM APIs, with strong evaluation and guardrails."
+ }
+}

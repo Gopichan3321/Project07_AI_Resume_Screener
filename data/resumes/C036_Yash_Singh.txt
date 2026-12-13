@@ -1,0 +1,25 @@
+Yash Singh
+Email: yash.c036@example.com | Phone: +91 9692376936 | Chennai
+
+SUMMARY
+Mechanical engineer with manufacturing experience.
+
+SKILLS
+Excel, MS-Excel, AutoCAD, SolidWorks
+
+EXPERIENCE
+Production Engineer, Orbit Retail (2019 - 2020)
+- Designed jigs and fixtures in SolidWorks; reduced machining time by 18%
+- Built Excel models with XLOOKUP, pivot tables and Power Query for monthly budget variance
+Production Engineer, Bluepeak Analytics (2020 - 2022)
+- Designed jigs and fixtures in SolidWorks; reduced machining time by 18%
+- Automated a 15-sheet MIS workbook in Excel, saving 6 hours a week
+Production Engineer, Kestrel Fintech (2022 - 2024)
+- Automated a 15-sheet MIS workbook in Excel, saving 6 hours a week
+- Led root-cause analysis on assembly-line defects
+Production Engineer, Bluepeak Analytics (2024 - Present)
+- Led root-cause analysis on assembly-line defects
+- Built Excel models with XLOOKUP, pivot tables and Power Query for monthly budget variance
+
+EDUCATION
+B.Tech Mechanical Engineering, Osmania University, 2019

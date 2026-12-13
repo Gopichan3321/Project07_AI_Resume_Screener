@@ -1,0 +1,23 @@
+Bhavana Iyer
+Email: bhavana.c021@example.com | Phone: +91 9664755685 | Pune
+
+SUMMARY
+Machine learning practitioner focused on models that ship.
+
+SKILLS
+AWS, FastAPI, Machine Learning, scikit-learn, Python, Pandas, PostgreSQL, MySQL, A/B testing, Hypothesis testing
+
+EXPERIENCE
+ML Engineer, Vayu Logistics (2020 - 2023)
+- Applied hypothesis testing and regression to explain drivers of store-level sales
+- Set up batch scoring jobs and drift monitoring for 3 production models
+- Built a churn classifier with scikit-learn pipelines, cross-validation and SHAP explanations
+- Wrote SQL queries with window functions and CTEs on a 40M-row sales table to build weekly KPIs
+Data Scientist, Saffron Insurance (2023 - Present)
+- Optimised slow MySQL reports with indexes, cutting run time from 12 min to 40 s
+- Built a churn classifier with scikit-learn pipelines, cross-validation and SHAP explanations
+- Deployed models as FastAPI services in Docker on AWS ECS with MLflow model registry
+- Cleaned and merged 12 CSV sources with Python pandas; automated the pipeline with scheduled scripts
+
+EDUCATION
+B.Sc Statistics, Osmania University, 2018
